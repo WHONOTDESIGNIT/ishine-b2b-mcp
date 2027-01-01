@@ -1,18 +1,59 @@
 {
-  "name": "ishine-netlify-mcp",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Read-only public B2B discovery MCP server for iShine (iplmanufacturer.com) on Netlify Functions",
+  "name": "ishine-b2b-mcp",
+  "version": "0.2.0",
+  "description": "Read-only public B2B discovery MCP server for iShine (iplmanufacturer.com): product specs, MOQ and order terms, certification scope, factory profile and a buyer inquiry workflow.",
+  "license": "MIT",
+  "author": "iShine (Shenzhen iShine Technology Co., Ltd.)",
+  "homepage": "https://iplmanufacturer.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "b2b",
+    "sourcing",
+    "oem",
+    "odm",
+    "manufacturing",
+    "ipl",
+    "beauty-device"
+  ],
   "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "lhm.plugin.json",
+    "assets",
+    "llms-install.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "dev": "tsx scripts/dev-server.ts",
     "sync": "node scripts/sync-from-site.mjs",
-    "test": "tsx scripts/test-mcp.ts && tsx scripts/test-leads.ts && tsx scripts/test-tier3.ts && tsx scripts/test-feedback.ts"
+    "test": "tsx scripts/test-mcp.ts && tsx scripts/test-leads.ts && tsx scripts/test-tier3.ts && tsx scripts/test-feedback.ts",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
