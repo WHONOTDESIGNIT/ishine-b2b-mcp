@@ -1,18 +1,25 @@
 # iShine B2B MCP
 
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+[![iShine B2B MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp)
 
 Official B2B MCP server for **iShine (Shenzhen iShine Technology Co., Ltd.)** — an OEM/ODM manufacturer of home-use IPL hair-removal devices and LED light-therapy beauty devices.
 
 This repository is the source of the public MCP endpoint used by buyers, purchasing agents and AI agents to look up iShine factory data: product specifications, MOQ and order terms, return policy, certifications, pricing access workflow and custom-project qualification.
 
-**Live endpoint:** `https://ishine-mcp.netlify.app/mcp` (Streamable HTTP, POST only)
+**Live endpoint:** `https://mcp.iplmanufacturer.com/mcp` (Streamable HTTP, POST only) — landing page with the full tool list: https://mcp.iplmanufacturer.com/ · mirror: `https://mcp.iplmanufacturer.com/mcp`
 
 **Company site:** https://iplmanufacturer.com · **Contact:** service@ishineco.com
 
 ## Why this exists
 
 Most B2B directories are built for humans scrolling a grid of product cards. An AI agent that needs to answer "can this factory do 300 units of an IPL device, what certifications do they hold, and how do I get a quote?" has no way to ask. This MCP server exposes the same facts as structured tool calls, with a built-in rule that public tools never invent factory prices.
+
+## Listed on Glama
+
+[![iShine B2B MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp)
+
+This server is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp). On that page you can browse the tool definitions, check the quality score, and try the endpoint online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Install in MCP clients
 
@@ -25,7 +32,7 @@ The production endpoint is a remote Streamable HTTP server, so no local build is
   "mcpServers": {
     "ishine-b2b": {
       "type": "http",
-      "url": "https://ishine-mcp.netlify.app/mcp"
+      "url": "https://mcp.iplmanufacturer.com/mcp"
     }
   }
 }
@@ -38,7 +45,7 @@ The production endpoint is a remote Streamable HTTP server, so no local build is
   "servers": {
     "ishine-b2b": {
       "type": "http",
-      "url": "https://ishine-mcp.netlify.app/mcp"
+      "url": "https://mcp.iplmanufacturer.com/mcp"
     }
   }
 }
