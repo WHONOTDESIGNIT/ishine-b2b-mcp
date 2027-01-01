@@ -1,0 +1,82 @@
+{
+  "last_reviewed_note": "Owner-updated rules for MCP v0.1 (2026-12-28).",
+  "summary": "iShine holds FDA 510(k) clearance K222537 on specific platforms and is CE marked. For brand-partner target-market compliance, certification support is open to discuss (FDA / CE / RoHS / SFDA / MDR / PSE etc.).",
+  "open_to_discuss_compliance": {
+    "headline": "Open to discuss — to help you win FDA / CE / RoHS / SFDA / MDR / PSE and other destination-market compliance.",
+    "message": "Open to discuss to help you win the FDA/CE/RoHS/SFDA/MDR/PSE etc. certifications and market-access requirements for your target market. Share your target country/region and product configuration, and iShine will assess the applicable pathway, testing scope and documentation plan for your private-label project.",
+    "markets_and_schemes": [
+      "FDA (510(k) platform / private-label listing pathways — open to discuss)",
+      "CE (LVD / EMC / MDR pathway assessment — open to discuss)",
+      "RoHS / REACH",
+      "SFDA (Saudi Food and Drug Authority requirements — open to discuss)",
+      "EU MDR (Annex XVI / medical device classification pathway — open to discuss)",
+      "PSE (Japan electrical appliance safety requirements — open to discuss)",
+      "Other destination-market schemes (e.g. UKCA, KC and market-specific documentation) — open to discuss"
+    ],
+    "honesty_rule": "Open-to-discuss compliance support means iShine can evaluate and support the project pathway, testing and documentation with the buyer. Do not present a certification or registration that is not currently held for that exact model as already granted."
+  },
+  "fda_510k_clearance": {
+    "k_number": "K222537",
+    "status": "Cleared — Traditional 510(k), substantially equivalent, decision October 2022",
+    "covered_models": [
+      "SKN001 (Euno)",
+      "SKN002 (Lumi)",
+      "SKN005 (Alpha, covered at platform level under K222537)",
+      "SKN006 (Emerald)",
+      "RoseSkinCo Lumi (client-branded model name in the K222537 record)"
+    ],
+    "scope_rule": "FDA 510(k) clearance applies to the specific cleared platforms/models recorded by the FDA (including the ones listed above — verify the full official listing via the FDA database URL). Describe as 'FDA 510(k) cleared', never 'FDA approved' or 'FDA certified'. For models outside the confirmed scope or custom private-label configurations, certification and market-access plans are open to discuss.",
+    "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+  },
+  "fda_establishment_registration": {
+    "fei_number": "FEI 3021338880",
+    "note": "Establishment registration is a database entry distinct from 510(k) clearance; do not conflate the two.",
+    "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRL/rl.cfm"
+  },
+  "other_verifiable_identifiers": {
+    "duns": "620658743 (searchable in D-U-N-S Lookup)",
+    "gudid_udi": "Cleared models are listed in the FDA GUDID/UDI system with commercial-distribution status (AccessGUDID: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfGUDID/Search.cfm)",
+    "legal_entity_credit_code": "91440300MA5GW6335H (China National Enterprise Credit Information Publicity System: gsxt.gov.cn)"
+  },
+  "ce_and_platform_standards": {
+    "ce_status": "CE marked. CE documentation and market-specific documentation for destination markets are available for relevant platforms.",
+    "en_60335_low_voltage_file": "EN 60335-1 + 2-23 low-voltage safety file for relevant CE and UKCA platforms (e.g. Lumi, Themis, Lumi 2 and other platforms — full platform list available on request).",
+    "photobiological_safety": "Per-platform IEC 62471 photobiological test reports.",
+    "biocompatibility": "ISO 10993-1 / -5 biocompatibility and cytotoxicity qualification for skin-contact components.",
+    "electrical_safety_reports": "IEC 60601-1 (third edition) electrical safety test reports used for FDA and CE technical files.",
+    "substances": "RoHS / REACH restricted-substance compliance documentation."
+  },
+  "lapsed_certifications_warning": {
+    "items": [
+      "ISO 13485",
+      "MDSAP"
+    ],
+    "status": "NOT HELD NOW — previously held until 2026-04-03 and not renewed at that time.",
+    "reason_and_next_step": "Reason for non-renewal: iShine's factory is relocating to a new address. Once the relocation is completed and all staff have fully moved over to the new facility, iShine will formally initiate the ISO 13485 and MDSAP certification process at the new site.",
+    "rule_for_ai": "Never claim iShine currently holds ISO 13485 or MDSAP certification. When asked, explain both the non-renewal reason (factory relocation and staff transition) and the plan to formally start certification after relocation is complete. Do not promise a specific certificate grant date."
+  },
+  "individual_credentials_not_company_certs": [
+    {
+      "person": "Eric An (安朝辉 / An Chaohui / An Zhaohui, Co-Founder & CEO)",
+      "credential": "Intertek MDSAP Internal Auditor Training, completed 14–15 May 2026, Shanghai, China. Certificate No. PTAMED2026051407.",
+      "scope": "This is an individual training completion credential, NOT an auditor accreditation and NOT a company certification. Verifiable with Intertek by certificate number."
+    }
+  ],
+  "documents_shared_with_buyers_on_request": [
+    "Platform Specification Sheet",
+    "FDA 510(k) Clearance Letter",
+    "CE Declaration of Conformity",
+    "RoHS / REACH Certificate",
+    "IEC 60601-1 Test Report",
+    "ISO 10993 Biocompatibility Report",
+    "Per-platform IEC 62471 photobiological test report and third-party testing data (on request)"
+  ],
+  "links": {
+    "quality_control": "https://iplmanufacturer.com/about/quality-control",
+    "compliance_overview_for_brands": "https://iplmanufacturer.com/ipl-for-brands",
+    "compliance_handover_service": "https://iplmanufacturer.com/services/compliance-handover",
+    "verify_request_contact": "https://iplmanufacturer.com/contact",
+    "sales_email": "maurice@ishineco.com",
+    "service_email": "service@ishineco.com"
+  }
+}

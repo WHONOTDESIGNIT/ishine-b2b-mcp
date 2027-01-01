@@ -1,0 +1,1199 @@
+[
+  {
+    "slug": "lumi",
+    "name": "Lumi IPL",
+    "platform_code": "SKN002",
+    "category": "ipl",
+    "tagline": "RoseSkinCo's Top Selling",
+    "description": "Lumi IPL is a custom iShine-built device created for RoseSkinCo. It is designed, engineered, and manufactured as a next-generation Lumi that differentiates from RoseSkinCo's earlier OG model and competes in the premium US IPL category.",
+    "colors": [
+      "White",
+      "Pink"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Standard",
+      "Window": "3.3 cm²",
+      "Energy": "1.5-5 J/cm²",
+      "Energy settings": "6 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "0.6-3 ms",
+      "Total energy range": "4-15 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Wavelength": "510-1100 nm",
+      "FDA 510(k) clearance": "K222537"
+    },
+    "features": [
+      {
+        "title": "Rapid Treatment",
+        "description": "3.3 cm² treatment window supports efficient coverage for at-home sessions."
+      },
+      {
+        "title": "Long-Lasting Lamp",
+        "description": "Delivers 999,999 flashes for long-term use."
+      }
+    ],
+    "configuration_grades": [
+      "Medical grade — for regulated retail chains",
+      "Non-medical grade — for DTC and marketplace channels"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": "651–692.4 g",
+      "packaging_note": "Neutral sleeve-box complete set: 651 g with 1.5 m adapter cord (box 18.2 × 11.2 × 11.4 cm; 18 pcs per carton, 12.4 kg carton gross) or 692.4 g with 3 m adapter cord (13.2 kg carton gross). Device net weight: 179.7 g. Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 99–129",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": true,
+      "note": "Covered by FDA 510(k) K222537 at the platform level. Describe as \"FDA 510(k) cleared\", never \"FDA approved\".",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/lumi"
+  },
+  {
+    "slug": "lumi-2",
+    "name": "Lumi 2 IPL",
+    "platform_code": "SKN011",
+    "category": "ipl",
+    "tagline": "Smart Skin Sensor + Chills Skin to 10°C",
+    "description": "The next-generation Lumi 2 IPL device combines advanced skin sensing technology with active cooling for a comfortable, effective hair removal experience.",
+    "colors": [
+      "White"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Support, sapphire ice feeling tech",
+      "Skin detection": "Smart sensor",
+      "Energy": "2.33-5.33 J/cm²",
+      "Lamp": "999,999 flashes",
+      "Window": "3.0 cm²",
+      "Wavelength": "510-1100nm",
+      "Warranty": "12 months"
+    },
+    "features": [
+      {
+        "title": "Skin Cooling Technology",
+        "description": "Active cooling keeps the skin cool at the moment of each flash, for a gentler treatment."
+      },
+      {
+        "title": "Smart Skin Sensor",
+        "description": "Real-time skin tone detection automatically adjusts energy output for safe use within the suitable skin-tone range."
+      },
+      {
+        "title": "High Flash Capacity",
+        "description": "999,999 flash lamp delivers years of treatments, making it ideal for long-term use."
+      }
+    ],
+    "configuration_grades": [
+      "Medical grade — for regulated retail chains"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": 932.2,
+      "display": "932.2 g",
+      "packaging_note": "Neutral sleeve-box complete set (box 18.2 × 11.2 × 11.4 cm; 18 pcs per carton, 17.5 kg carton gross). Mailer-box add-on size 188 × 121 × 120 mm is listed separately without a combined weight. Device net weight on packing list: 275 g. Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 259–299",
+      "rsp_source_type": "owner_updated",
+      "rsp_note": "Suggested retail price (excl. VAT) updated by iShine — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/lumi-2"
+  },
+  {
+    "slug": "venus",
+    "name": "Venus IPL",
+    "platform_code": "SKN010",
+    "category": "ipl",
+    "tagline": "Ice Feeling + Quartz Lamp",
+    "description": "The Venus IPL device features advanced ice plate cooling technology, providing a comfortable, gentle hair removal experience.",
+    "colors": [
+      "Pearl White",
+      "Violet",
+      "Blush Pink",
+      "Midnight Black"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Support, sapphire ice feeling tech",
+      "Window": "3.0 cm²",
+      "Energy": "2-6 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3.5 ms",
+      "Cooling temperature": "5°C (ambient 25°C)",
+      "Time to cooling temperature": "1 minute",
+      "Total energy range": "4-18 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 4000mA (48W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "169 × 69.3 × 38.8 mm",
+      "Net weight": "275 g"
+    },
+    "features": [
+      {
+        "title": "Ice Plate Cooling",
+        "description": "Advanced ice plate cooling technology keeps skin comfortable during treatment, minimizing discomfort."
+      },
+      {
+        "title": "Energy Density Range",
+        "description": "2-6 J/cm² energy density range with 5 settings for flexible treatment programs."
+      },
+      {
+        "title": "Multiple Color Options",
+        "description": "Available in Pearl White, Violet, Blush Pink, and Midnight Black to match any brand aesthetic."
+      },
+      {
+        "title": "Repeatable Performance",
+        "description": "2-6 J/cm² across 5 energy settings, with a 3.0 cm² treatment window."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration",
+      "Low-specification configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 229–259",
+      "rsp_source_type": "owner_updated",
+      "rsp_note": "Suggested retail price (excl. VAT) updated by iShine — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/venus"
+  },
+  {
+    "slug": "hestia",
+    "name": "Hestia IPL",
+    "platform_code": "SKN012PRO",
+    "category": "ipl",
+    "tagline": "Smart App-Connected Hair Removal",
+    "description": "Hestia IPL combines smart app connectivity with advanced hair removal technology for a personalized treatment experience.",
+    "colors": [
+      "White",
+      "Black",
+      "Beige",
+      "Teal"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Standard",
+      "Window": "3.3 cm²",
+      "Energy": "2-5.0 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3 ms FWHM",
+      "Total energy range": "16.5 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 4000mA (48W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "128 × 83 × 47 mm",
+      "Net weight": "195 g"
+    },
+    "features": [
+      {
+        "title": "App-Connected Scheduling",
+        "description": "Plan and track your treatment schedule through the mobile app for consistent results."
+      },
+      {
+        "title": "Progress Tracking",
+        "description": "Monitor your treatment history and skin improvements over time with detailed analytics."
+      },
+      {
+        "title": "Multi-Color Design",
+        "description": "Available in White, Black, Beige, and Teal for flexible brand customization."
+      },
+      {
+        "title": "Data-Driven Results",
+        "description": "Treatment data helps users stick to their schedule and achieve optimal results faster."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": 672.4,
+      "display": "672.4 g",
+      "packaging_note": "Complete packaged unit set (20 pcs per carton, 14.29 kg carton gross; device net weight 195 g matches product spec). Single-box inner dimension is omitted until re-verified with factory packing records. Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 169–199",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/hestia"
+  },
+  {
+    "slug": "alpha",
+    "name": "Alpha IPL",
+    "platform_code": "SKN005",
+    "category": "ipl",
+    "tagline": "High-Efficiency IPL Device",
+    "description": "The Alpha IPL device is designed for efficient at-home sessions, with a single-lamp architecture and stable, repeatable energy delivery for private-label programs.",
+    "colors": [
+      "Stealth Black",
+      "Silver",
+      "Navy Blue"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Standard",
+      "Window": "3.3 cm²",
+      "Energy": "2-5 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3.5 ms",
+      "Total energy range": "16.5 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "132.5 × 83 × 48 mm",
+      "Net weight": "275 g",
+      "FDA 510(k) clearance": "K222537"
+    },
+    "features": [
+      {
+        "title": "Efficient Output",
+        "description": "2-5 J/cm² energy density range with 5 settings for flexible treatment programs."
+      },
+      {
+        "title": "Single-Lamp Architecture",
+        "description": "One quartz lamp in a straightforward optical path, built for repeatable output across a production run."
+      },
+      {
+        "title": "Long-Lasting Lamp",
+        "description": "Quartz single lamp designed to deliver up to 999,999 flashes."
+      },
+      {
+        "title": "Private-Label Ready",
+        "description": "Supports UV filtering and an integrated safety system for OEM/ODM programs."
+      }
+    ],
+    "configuration_grades": [
+      "Medical grade — for regulated retail chains",
+      "Non-medical grade — for DTC and marketplace channels"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 129–159",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": true,
+      "note": "Covered by FDA 510(k) K222537 at the platform level. Describe as \"FDA 510(k) cleared\", never \"FDA approved\".",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/alpha"
+  },
+  {
+    "slug": "emerald",
+    "name": "Emerald IPL",
+    "platform_code": "SKN006",
+    "category": "ipl",
+    "tagline": "Emerald Design IPL",
+    "description": "Emerald IPL is designed for sensitive-skin positioning, with a gentle energy density range and a safety-first treatment approach.",
+    "colors": [
+      "Emerald Green",
+      "Pearl White",
+      "Silver"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "None",
+      "Window": "3.3 cm²",
+      "Energy": "2-5.0 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3 ms",
+      "Total energy range": "16.5 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "135.5 × 86 × 52.5 mm",
+      "Net weight": "205 g",
+      "FDA 510(k) clearance": "K222537"
+    },
+    "features": [
+      {
+        "title": "Gentle Energy Density",
+        "description": "2–5.0 J/cm² with 5 energy settings, positioned for sensitive-skin routines."
+      },
+      {
+        "title": "Elegant Color Options",
+        "description": "Available in Emerald Green, Pearl White, and Silver for a premium look."
+      },
+      {
+        "title": "Safety-First Design",
+        "description": "Built-in safety features ensure gentle treatment even on delicate areas."
+      }
+    ],
+    "configuration_grades": [
+      "Medical grade — for regulated retail chains",
+      "Non-medical grade — for DTC and marketplace channels"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": "655.5–719 g",
+      "packaging_note": "Complete packaged set: 655.5 g in standard box (22 pcs per carton, 15.1 kg carton gross) or 719 g in large neutral blister package with razor/eyewear accessories (24 pcs per carton, 18.2 kg carton gross). Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 139–169",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": true,
+      "note": "Covered by FDA 510(k) K222537 at the platform level. Describe as \"FDA 510(k) cleared\", never \"FDA approved\".",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/emerald"
+  },
+  {
+    "slug": "euno",
+    "name": "Euno IPL",
+    "platform_code": "SKN001",
+    "category": "ipl",
+    "tagline": "Compact & Portable Design",
+    "description": "Euno IPL is a compact, travel-friendly device designed for convenient at-home use without compromising on performance.",
+    "colors": [
+      "Travel White",
+      "Blush Pink",
+      "Mint"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Standard",
+      "Window": "3.3 cm²",
+      "Energy": "2-4.5 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "0.8-3 ms FWHM",
+      "Total energy range": "14.5 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "130 × 80 × 48 mm",
+      "Net weight": "194.1 g",
+      "Power": "Corded",
+      "FDA 510(k) clearance": "K222537"
+    },
+    "features": [
+      {
+        "title": "True Portability",
+        "description": "Compact form factor and 275 g net weight support travel-friendly positioning."
+      },
+      {
+        "title": "Corded Power",
+        "description": "Corded configuration supports stable power delivery during sessions."
+      },
+      {
+        "title": "Compact Yet Effective",
+        "description": "2–4.5 J/cm² with 5 energy settings for flexible routines."
+      },
+      {
+        "title": "Fresh Color Options",
+        "description": "Available in Travel White, Blush Pink, and Mint for a stylish look."
+      }
+    ],
+    "configuration_grades": [
+      "Medical grade — for regulated retail chains",
+      "Non-medical grade — for DTC and marketplace channels"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": 612.1,
+      "display": "612.1 g",
+      "packaging_note": "Complete packaged unit set (package 22.5 × 14 × 8.5 cm; 24 pcs per carton, 15.6 kg carton gross). Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [
+      {
+        "variant_name": "Euno 3-head custom variant (variant SKU)",
+        "description": "A special customized variant SKU of Euno equipped with 3 interchangeable treatment heads — distinct from the standard Euno configuration listed in specs.",
+        "pricing": "Price is negotiable — quoted via inquiry with iShine company directly based on configuration and order volume."
+      }
+    ],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 99–129",
+      "rsp_source_type": "owner_updated",
+      "rsp_note": "Suggested retail price (excl. VAT) for the Euno cost-down configuration — retail guidance only, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": true,
+      "note": "Covered by FDA 510(k) K222537 at the platform level. Describe as \"FDA 510(k) cleared\", never \"FDA approved\".",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/euno"
+  },
+  {
+    "slug": "themis",
+    "name": "Themis IPL",
+    "platform_code": "SKN004",
+    "category": "ipl",
+    "tagline": "Ice Feeling Professional Treatment",
+    "description": "Themis IPL delivers ice-cooling contact comfort on a single-lamp platform with a 3.0 cm² window, 9 energy settings and interchangeable heads.",
+    "colors": [
+      "Stealth Black",
+      "Silver",
+      "Navy Blue"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Support, ice-cooling contact",
+      "Window": "3.0 cm²",
+      "Energy": "1.5-5.5 J/cm²",
+      "Energy settings": "9 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3.5 ms",
+      "Cooling temperature": "5°C (ambient 25°C)",
+      "Time to cooling temperature": "1 minute",
+      "Total energy range": "5-18 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 4000mA (48W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "212 × 63 × 67 mm",
+      "Net weight": "270 g"
+    },
+    "features": [
+      {
+        "title": "Ice-Cooling Contact",
+        "description": "Ice-cooling contact: the metal contact plate is cooled to 5 °C at 25 °C ambient and reaches setpoint in about a minute, so every pulse feels cold on the skin."
+      },
+      {
+        "title": "Energy Density Range",
+        "description": "1.5-5.5 J/cm² energy density range with 9 settings for flexible treatment programs."
+      },
+      {
+        "title": "Flexible Treatment Programs",
+        "description": "1.5-5.5 J/cm² across 9 energy settings, for at-home treatment programs."
+      },
+      {
+        "title": "Premium Design",
+        "description": "Available in Stealth Black, Silver, and Navy Blue for a sophisticated aesthetic."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": 1124.7,
+      "display": "1124.7 g",
+      "packaging_note": "Neutral complete set with standard accessories (box 24.5 × 27 × 9.8 cm; 20 pcs per carton, 24.97 kg carton gross; smaller shared carton option fits 12 pcs). Source: iShine packing list 2026-09-04."
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 189–229",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/themis"
+  },
+  {
+    "slug": "hebe",
+    "name": "Hebe IPL",
+    "platform_code": null,
+    "category": "ipl",
+    "tagline": "Ice-Cooling Contact + Safety Lock",
+    "description": "Hebe IPL is a safety-focused platform with ice-cooling contact and a safety lock, positioned for brands that want a more premium and reassuring treatment experience.",
+    "colors": [
+      "Tech Black",
+      "Future Silver",
+      "Cosmic Blue"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Ice cooling on a metal contact surface",
+      "Window": "3.0 cm²",
+      "Energy": "2-5.0 J/cm²",
+      "Energy settings": "5 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3.5 ms FWHM",
+      "Total energy range": "16.5 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 4000mA (48W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Lamp material": "Quartz",
+      "Warranty": "12 months",
+      "Wavelength": "510-1100 nm"
+    },
+    "features": [
+      {
+        "title": "Five Energy Levels",
+        "description": "Five energy settings from 2–5.0 J/cm² give a brand room to build a graduated treatment protocol."
+      },
+      {
+        "title": "Safety Lock Support",
+        "description": "Additional safety-lock positioning supports controlled operation during treatment."
+      },
+      {
+        "title": "48W Power Delivery",
+        "description": "12V / 4000mA adapter supports stable output and fast cooling performance."
+      },
+      {
+        "title": "Premium Color Options",
+        "description": "Available in Tech Black, Future Silver, and Cosmic Blue for premium retail presentation."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": "ICE Contacting: the \"Ice tech\" wording in older price-sheet copy refers to ICE Contacting (contact surface), not active refrigeration cooling. Always defer to the Cooling specification above.",
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 159–189",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/hebe"
+  },
+  {
+    "slug": "helix",
+    "name": "Helix IPL",
+    "platform_code": null,
+    "category": "ipl",
+    "tagline": "Ice Cooling + 9 Intensity Levels",
+    "description": "Helix IPL pairs advanced sapphire ice cooling with a digital display and 9 intensity levels for precise, comfortable at-home treatments.",
+    "colors": [
+      "White",
+      "Gold",
+      "Black"
+    ],
+    "specs": {
+      "Type": "Home-use IPL (single quartz lamp)",
+      "Cooling": "Support, sapphire ice feeling tech",
+      "Window": "3.0 cm²",
+      "Energy": "2-5.0 J/cm²",
+      "Energy settings": "9 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1.0-3.5 ms",
+      "Cooling temperature": "8°C (ambient 25°C)",
+      "Time to cooling temperature": "2 minutes",
+      "Total energy range": "15 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Wavelength": "510-1100 nm",
+      "Display": "Digital display"
+    },
+    "features": [
+      {
+        "title": "Sapphire Ice Cooling",
+        "description": "Advanced sapphire cooling technology keeps skin comfortable at 8°C, reaching setpoint in just 2 minutes for a soothing treatment."
+      },
+      {
+        "title": "9 Intensity Levels",
+        "description": "Precise energy control with 9 intensity settings, more than standard 5-level devices, for personalized treatment programs."
+      },
+      {
+        "title": "Digital Display",
+        "description": "Built-in digital display shows real-time energy level and status for intuitive operation and precise treatment control."
+      },
+      {
+        "title": "Long-Lasting Lamp",
+        "description": "Quartz lamp delivers 999,999 flashes for years of reliable treatments."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 199–229",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/helix"
+  },
+  {
+    "slug": "eirene",
+    "name": "Eirene IPL",
+    "platform_code": null,
+    "category": "ipl",
+    "tagline": "Battery-powered Home IPL — iShine In-House Development Case",
+    "description": "Eirene is a battery-powered home IPL device developed in-house by iShine, representing iShine's self-developed battery-powered home IPL hair-removal project. Technical platform configuration: 5–7 J/cm² energy range, 800,000 flashes, 4.0 cm² window, 570–1200 nm wavelength and enhanced UV-cut filter.",
+    "colors": [
+      "Soft Pink",
+      "Pearl White",
+      "Lavender"
+    ],
+    "specs": {
+      "Type": "Battery-powered home IPL device",
+      "Cooling": "Standard",
+      "Energy": "5-7 J/cm²",
+      "Lamp": "800,000 flashes",
+      "Window": "4.0 cm²",
+      "Wavelength": "570-1200nm",
+      "UV-cut filter": "Enhanced",
+      "Warranty": "12 months"
+    },
+    "features": [
+      {
+        "title": "Battery-Powered Home IPL Design",
+        "description": "Battery-operated home IPL architecture developed in-house by iShine as an early in-house battery-IPL development case."
+      },
+      {
+        "title": "Enhanced UV Protection",
+        "description": "Advanced UV-cut filter provides extra protection for delicate skin during treatment."
+      },
+      {
+        "title": "Gentle Energy Profile",
+        "description": "Optimized 5-7 J/cm² across a 570-1200 nm wavelength range, for gentle hair reduction."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": {
+      "case_type": "Self-developed battery-powered home IPL project (early in-house development case)",
+      "power_source": "Battery-powered (battery-operated) home IPL design",
+      "positioning": "iShine 自研的电池款家用 IPL 代表项目 (early in-house development case developed by iShine for battery-powered home IPL hair removal).",
+      "pioneering_context": "It may be described as an early/pioneering exploration of battery-powered IPL hair removal — framed as an exploratory in-house case rather than an absolute market-first claim.",
+      "oem_and_pricing": "No fixed bulk reference price listed on the 2026-12-23 external sheet. For OEM inquiries on this battery-powered IPL model, specifications, target-market compliance and factory pricing are available on request (open to discuss)."
+    },
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Quoted per project via formal written quotation — not listed with numeric prices on the standard price sheet. get_factory_pricing will NOT return numeric prices for this model even with an API key; request a formal quote via maurice@ishineco.com.",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 199–229",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/eirene"
+  },
+  {
+    "slug": "wooden",
+    "name": "Wooden",
+    "platform_code": null,
+    "category": "ipl",
+    "tagline": "Luxury Collection with Wooden Finish",
+    "description": "Wooden is an original wooden-finish IPL platform designed by iShine for high-end positioning and luxury unboxing experiences.",
+    "colors": [
+      "Gold",
+      "Rose Gold",
+      "Champagne"
+    ],
+    "specs": {
+      "Type": "Luxury aesthetics",
+      "Cooling": "Support, ice-cooling contact",
+      "Window": "3.0 cm²",
+      "Energy": "1-5 J/cm²",
+      "Energy settings": "9 levels",
+      "Lamp": "Delivers 999,999 flashes",
+      "Auto-flash": "Support",
+      "Pulse duration (FWHM)": "1-3.5 ms",
+      "Total energy range": "4-15 J",
+      "Input voltage": "100-240 V",
+      "Adapter": "12V / 3000mA (36W)",
+      "UV filter": "Yes",
+      "Integrated safety system": "Yes",
+      "Skin tone sensor": "No",
+      "Lamp material": "Quartz",
+      "Lamp configuration": "Single lamp",
+      "Warranty": "12 months",
+      "Max optical power density": "500 W/cm²",
+      "Wavelength": "510-1100 nm",
+      "Device size": "169 × 69.3 × 38.8 mm",
+      "Net weight": "275 g"
+    },
+    "features": [
+      {
+        "title": "Luxury Aesthetics",
+        "description": "Premium wooden finish and gold accents create an unboxing experience that rivals luxury beauty brands."
+      },
+      {
+        "title": "Ice-Cooling Contact",
+        "description": "Ice cooling on a metal contact surface keeps every pulse comfortable on the skin, so the premium wooden build does not have to trade comfort for looks."
+      },
+      {
+        "title": "Premium Unboxing",
+        "description": "Designed for high-end retail with luxurious packaging and presentation that elevates brand perception."
+      },
+      {
+        "title": "Exclusive Color Selection",
+        "description": "Available in Gold, Rose Gold, and Champagne for a truly premium appearance."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": "Official iShine model name: Wooden — an original design by iShine. iShine is the original manufacturer; the market has many third-party replicas with unreliable quality, so buyers should confirm genuine iShine originals.",
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Quoted per project via formal written quotation — not listed with numeric prices on the standard price sheet. get_factory_pricing will NOT return numeric prices for this model even with an API key; request a formal quote via maurice@ishineco.com.",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 229–269",
+      "rsp_source_type": "regular_clients_reference",
+      "rsp_note": "Suggested retail price (RSP) reference based on the retail positioning of historical regular B2B clients who have genuine purchase history with iShine (for reference only; excl. VAT; NOT iShine factory price and not a guaranteed retail price)."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/wooden"
+  },
+  {
+    "slug": "led-therapy-mask-001a",
+    "name": "LED Therapy Mask 001A",
+    "platform_code": null,
+    "category": "led",
+    "tagline": "4-Wavelength Wearable LED Mask",
+    "description": "A home-use wearable LED skincare mask with 600 SMD LEDs across red, yellow, blue and near-infrared light, eight smart modes, and a handheld remote control that also carries the battery. A cosmetic skincare device for home use - it is not intended to diagnose, treat, cure or prevent any disease or medical condition.",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "specs": {
+      "Light source": "600 SMD LEDs across four wavelengths",
+      "Wavelengths": "630-660 nm red, 590-595 nm yellow, 415 nm blue, 830 nm near-infrared",
+      "Modes": "8 smart modes (M1-M8)",
+      "Control": "Handheld remote control (press and hold to power, short press to change mode)",
+      "Session time": "10-15 minutes",
+      "Recommended frequency": "1-5 sessions per week, depending on the mode",
+      "Maximum use per area": "Once per day",
+      "Auto shut-off": "Yes, at the end of each session",
+      "Battery": "5,000 mAh lithium-ion, built into the remote control",
+      "Charging": "USB-C, approx. 3 hours",
+      "Sessions per charge": "Approx. 15-20 sessions",
+      "Charging input": "DC 5 V 1 A (15 W max)",
+      "Eye protection": "Built-in eye cups",
+      "Dimensions": "243 x 200 x 150 mm (per user manual)",
+      "Net weight": "362.8 g",
+      "Finish": "Available in Black or White",
+      "Head fastening": "Adjustable hook-and-loop straps",
+      "In the box": "Mask main unit, remote control, USB-C cable, storage pouch, user manual",
+      "Warranty": "12 months"
+    },
+    "features": [
+      {
+        "title": "Four Wavelengths in One Mask",
+        "description": "600 SMD LEDs cover red, yellow, blue and near-infrared light, so a single wearable serves four different cosmetic routines."
+      },
+      {
+        "title": "Eight Smart Modes",
+        "description": "M1 to M8 pair specific wavelength combinations for different cosmetic concerns, switched from the handheld remote control."
+      },
+      {
+        "title": "15-20 Sessions per Charge",
+        "description": "A 5,000 mAh battery inside the remote control powers roughly 15-20 sessions and recharges over USB-C in about three hours."
+      },
+      {
+        "title": "Eye Cups and Auto Shut-Off",
+        "description": "Built-in eye cups shield the eyes during use, and the mask switches itself off when the session ends."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units (a 100-unit initial order is open to discussion)",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 199–229",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/led-therapy-mask-001a"
+  },
+  {
+    "slug": "led-therapy-mask-002a",
+    "name": "LED Therapy Mask 002A",
+    "platform_code": null,
+    "category": "led",
+    "tagline": "7 Colours + NIR Silicone LED Mask",
+    "description": "A home-use LED skincare mask in soft silicone and ABS, carrying 264 LEDs across seven visible colours plus 850 nm near-infrared. A 3,000 mAh battery runs for about three hours and recharges in roughly one hour. A cosmetic skincare device for home use - it is not intended to diagnose, treat, cure or prevent any disease or medical condition.",
+    "colors": [
+      "Rose golden (customizable)"
+    ],
+    "specs": {
+      "Product name": "LED Facial Mask",
+      "Model No.": "002A",
+      "Material": "Soft silicone + ABS",
+      "Product size": "290 x 195 x 3.5 mm (29 x 19.5 x 0.35 cm)",
+      "Product weight": "148 g",
+      "Packaging size": "270 x 200 x 80 mm (27 x 20 x 8 cm)",
+      "Packaging weight": "600 g",
+      "QTY": "20 pcs per carton",
+      "Carton size": "550 x 406 x 410 mm (55 x 40.6 x 41 cm)",
+      "N.W. / G.W.": "12.8 kg / 13.4 kg per carton",
+      "Colour": "Rose golden / customizable",
+      "Feature": "7 colours + NIR (near-infrared) LED light therapy",
+      "LED colours": "Red 630 nm, green 525 nm, blue 465 nm, purple 390 nm, yellow 610 nm, cyan 490 nm, white 460-850 nm (mix), NIR 850 nm",
+      "LEDs": "66 x 4 = 264 pcs",
+      "Battery capacity": "3,000 mAh",
+      "Working time": "Approx. 3 hours",
+      "Charging time": "Approx. 1 hour",
+      "Power": "6 W",
+      "Input voltage": "5 V / 1 A",
+      "Package includes": "Mask x1, manual x1, remote controller x1, eye shade x1, charging cable x1",
+      "Warranty": "12 months"
+    },
+    "features": [
+      {
+        "title": "Seven Colours + Near-Infrared",
+        "description": "264 LEDs cover red 630 nm, green 525 nm, blue 465 nm, purple 390 nm, yellow 610 nm, cyan 490 nm, white 460-850 nm and 850 nm near-infrared."
+      },
+      {
+        "title": "Soft Silicone + ABS",
+        "description": "A 148 g flexible mask measuring 290 x 195 x 3.5 mm that bends with the face instead of sitting away from it."
+      },
+      {
+        "title": "One-Hour Charge, Three-Hour Runtime",
+        "description": "A 3,000 mAh battery charges in roughly one hour and runs for about three hours."
+      },
+      {
+        "title": "Complete Kit",
+        "description": "Supplied with a handheld remote controller, eye shade, charging cable and user manual."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units (a 100-unit initial order is open to discussion)",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 189–219",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/led-therapy-mask-002a"
+  },
+  {
+    "slug": "led-therapy-panel-f618",
+    "name": "LED Therapy Panel F618",
+    "platform_code": null,
+    "category": "led",
+    "tagline": "Tabletop 4-Wavelength Light Panel",
+    "description": "A mains-powered tabletop LED light therapy panel for facial and body cosmetic care: 216 LED chips across blue, yellow, red and infrared wavelengths, 54 faceted lenses, and eight selectable modes. A cosmetic skincare device for home use - it is not intended to diagnose, treat, cure or prevent any disease or medical condition.",
+    "colors": [
+      "White / light grey"
+    ],
+    "specs": {
+      "Retail packaging name": "LED Light Therapy Panel",
+      "Light source": "LED, 216 chips across four wavelengths",
+      "LED array": "54 faceted hexagonal lenses in a honeycomb layout, with four LED chips at each lens position",
+      "Wavelengths": "460 nm blue, 590 nm yellow, 662 nm red, 850 nm infrared",
+      "Infrared": "850 nm, combined into every treatment mode",
+      "Modes": "8 treatment modes (P1-P8) plus standby",
+      "Control": "Single touch key; the active mode code shows on the front display",
+      "Application area": "Face and body; two modes are documented for scalp and intimate-area use",
+      "Session time": "15-20 minutes per mode, approx. 20 minutes per body part",
+      "Maximum use per body part": "30 minutes",
+      "Maximum use per session": "60 minutes",
+      "Eye protection": "Protective sunglasses supplied; required during use",
+      "Power source": "Mains only, through the supplied adapter (no battery)",
+      "Adapter": "AC 100-240 V, 50/60 Hz to DC 12 V 1.5 A",
+      "Output power": "15 W max",
+      "Dimensions": "222 x 166 x 27 mm",
+      "Net weight": "620 g (main unit 530 g, adapter 90 g)",
+      "Stand": "Folding rear support leg",
+      "Manufacturing standard": "GB 4706.1-2005 and GB 4706.15-2008",
+      "In the box": "Main unit, power adapter, user manual, protective sunglasses",
+      "QTY": "20 pcs per carton",
+      "Carton size": "485 x 480 x 410 mm (48.5 x 48 x 41 cm)",
+      "Gross weight": "18.835 kg per carton (actual weight)",
+      "Country of origin": "Made in China",
+      "Warranty": "12 months"
+    },
+    "features": [
+      {
+        "title": "Four Wavelengths, Every Mode",
+        "description": "Blue 460 nm, yellow 590 nm, red 662 nm and infrared 850 nm - infrared is combined into all eight treatment modes."
+      },
+      {
+        "title": "216 LEDs Behind 54 Faceted Lenses",
+        "description": "Each of the 54 lens positions carries four LED chips, arranged in a honeycomb across the panel."
+      },
+      {
+        "title": "Eight Selectable Modes",
+        "description": "One touch key cycles through P1 to P8, with the active code shown on the front display."
+      },
+      {
+        "title": "Desk or Floor Standing",
+        "description": "A folding rear support leg sets the panel at the angle you need, and it runs from the supplied 12 V adapter."
+      }
+    ],
+    "configuration_grades": [
+      "Standard configuration"
+    ],
+    "naming_note": null,
+    "url_note": null,
+    "special_case": null,
+    "neutral_full_set_weight": {
+      "value_g": null,
+      "display": null,
+      "packaging_note": null
+    },
+    "feature_clarification": null,
+    "custom_variants": [],
+    "commercial": {
+      "factory_pricing_access": "Protected — retrieved via get_factory_pricing when the MCP client is configured with an iShine-issued API key (after qualification review; see get_pricing_access_guide).",
+      "sample_moq": "Sample MOQ: 1 unit",
+      "bulk_moq": "Bulk MOQ: 500 units (a 100-unit initial order is open to discussion)",
+      "moq_rule_from_quote": "Standard bulk production MOQ: 500 units per model per order. Small MVP trial quantities below 500 units are open to inquiry and quoted separately.",
+      "suggested_retail_price_excl_vat": "USD 169–199",
+      "rsp_source_type": "published_site",
+      "rsp_note": "Published RSP (excl. VAT) on iplmanufacturer.com — brand-partner retail guidance, not iShine factory price."
+    },
+    "fda_510k": {
+      "cleared_under_k222537": false,
+      "note": "Not listed here under K222537 model-code scope; CE documentation and other destination-market compliance pathways (open to discuss).",
+      "verify_url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm"
+    },
+    "product_url": "https://iplmanufacturer.com/products/led-therapy-panel-f618"
+  }
+]

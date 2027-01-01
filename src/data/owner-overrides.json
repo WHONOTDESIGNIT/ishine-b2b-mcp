@@ -1,0 +1,87 @@
+{
+  "led_external_sku_mapping": {
+    "led-therapy-mask-001a": "SLD01",
+    "led-therapy-mask-002a": "SLD02",
+    "led-therapy-panel-f618": "3018"
+  },
+  "rsp_overrides": {
+    "lumi-2": {
+      "value": "USD 259–299",
+      "type": "owner_updated",
+      "note": "Suggested retail price (excl. VAT) updated by iShine — brand-partner retail guidance, not iShine factory price."
+    },
+    "venus": {
+      "value": "USD 229–259",
+      "type": "owner_updated",
+      "note": "Suggested retail price (excl. VAT) updated by iShine — brand-partner retail guidance, not iShine factory price."
+    },
+    "euno": {
+      "value": "USD 99–129",
+      "type": "owner_updated",
+      "note": "Suggested retail price (excl. VAT) for the Euno cost-down configuration — retail guidance only, not iShine factory price."
+    }
+  },
+  "neutral_full_set_weights": {
+    "lumi": {
+      "value_g": null,
+      "display": "651–692.4 g",
+      "packaging_note": "Neutral sleeve-box complete set: 651 g with 1.5 m adapter cord (box 18.2 × 11.2 × 11.4 cm; 18 pcs per carton, 12.4 kg carton gross) or 692.4 g with 3 m adapter cord (13.2 kg carton gross). Device net weight: 179.7 g. Source: iShine packing list 2026-09-04."
+    },
+    "lumi-2": {
+      "value_g": 932.2,
+      "display": "932.2 g",
+      "packaging_note": "Neutral sleeve-box complete set (box 18.2 × 11.2 × 11.4 cm; 18 pcs per carton, 17.5 kg carton gross). Mailer-box add-on size 188 × 121 × 120 mm is listed separately without a combined weight. Device net weight on packing list: 275 g. Source: iShine packing list 2026-09-04."
+    },
+    "themis": {
+      "value_g": 1124.7,
+      "display": "1124.7 g",
+      "packaging_note": "Neutral complete set with standard accessories (box 24.5 × 27 × 9.8 cm; 20 pcs per carton, 24.97 kg carton gross; smaller shared carton option fits 12 pcs). Source: iShine packing list 2026-09-04."
+    },
+    "hestia": {
+      "value_g": 672.4,
+      "display": "672.4 g",
+      "packaging_note": "Complete packaged unit set (20 pcs per carton, 14.29 kg carton gross; device net weight 195 g matches product spec). Single-box inner dimension is omitted until re-verified with factory packing records. Source: iShine packing list 2026-09-04."
+    },
+    "euno": {
+      "value_g": 612.1,
+      "display": "612.1 g",
+      "packaging_note": "Complete packaged unit set (package 22.5 × 14 × 8.5 cm; 24 pcs per carton, 15.6 kg carton gross). Source: iShine packing list 2026-09-04."
+    },
+    "emerald": {
+      "value_g": null,
+      "display": "655.5–719 g",
+      "packaging_note": "Complete packaged set: 655.5 g in standard box (22 pcs per carton, 15.1 kg carton gross) or 719 g in large neutral blister package with razor/eyewear accessories (24 pcs per carton, 18.2 kg carton gross). Source: iShine packing list 2026-09-04."
+    }
+  },
+  "rename_products": {
+    "wooden": {
+      "name": "Wooden",
+      "naming_note": "Official iShine model name: Wooden — an original design by iShine. iShine is the original manufacturer; the market has many third-party replicas with unreliable quality, so buyers should confirm genuine iShine originals.",
+      "url_note": null
+    }
+  },
+  "search_aliases": {
+    "wooden": [
+      "wooden"
+    ]
+  },
+  "special_cases": {
+    "eirene": {
+      "case_type": "Self-developed battery-powered home IPL project (early in-house development case)",
+      "power_source": "Battery-powered (battery-operated) home IPL design",
+      "positioning": "iShine 自研的电池款家用 IPL 代表项目 (early in-house development case developed by iShine for battery-powered home IPL hair removal).",
+      "pioneering_context": "It may be described as an early/pioneering exploration of battery-powered IPL hair removal — framed as an exploratory in-house case rather than an absolute market-first claim.",
+      "oem_and_pricing": "No fixed bulk reference price listed on the 2026-12-23 external sheet. For OEM inquiries on this battery-powered IPL model, specifications, target-market compliance and factory pricing are available on request (open to discuss)."
+    }
+  },
+  "color_overrides": {
+    "led-therapy-mask-001a": {
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "finish_label": "Finish",
+      "finish_value": "Available in Black or White"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "trade_name": "iShine",
+  "legal_name": "Shenzhen iShine Technology Co., Ltd.",
+  "legal_name_zh": "深圳市爱诗恩科技有限公司",
+  "legal_entity_no": "91440300MA5GW6335H",
+  "aliases": [
+    "Aisien / Aishien (pinyin romanization of 爱诗恩 appearing in patent assignments; same legal entity)"
+  ],
+  "business_model": "B2B OEM/ODM manufacturer of home-use IPL hair-removal devices and LED light-therapy beauty devices, for beauty brands, retailers and private-label programmes.",
+  "founded": "Legal entity incorporated in Shenzhen in 2021; the founding and engineering team's work on home-use IPL devices (development, manufacturing, industrial design) dates to 2018.",
+  "headquarters": "Shenzhen, Guangdong, China",
+  "factory_address": "Room 401, Building 5, No.37 Makan Road, Xili Street, Bao'an District, Shenzhen, Guangdong 518071, China",
+  "identity": {
+    "fda_establishment_registration_fei": "FEI 3021338880",
+    "duns": "620658743"
+  },
+  "scale_company_reported": {
+    "devices_produced_to_date": "500,000+",
+    "global_brand_clients": "50+",
+    "countries_shipped_to": "20+",
+    "verification_label": "Company-reported figures, not independently verified."
+  },
+  "contact": {
+    "email": "service@ishineco.com",
+    "sales_contact": {
+      "name": "Maurice",
+      "email": "maurice@ishineco.com",
+      "phone": "+86 150 1289 1148"
+    },
+    "phone_whatsapp_wechat": "+86 150 1289 1148",
+    "contact_page": "https://iplmanufacturer.com/contact"
+  },
+  "factory_visit": {
+    "open_to_buyers": true,
+    "booking": "Book by email to service@ishineco.com or WhatsApp/WeChat +86 150 1289 1148 at least 1–2 days in advance.",
+    "hours": "Monday to Friday, 08:00–17:30 China Standard Time (UTC+8), lunch break 12:00–13:30. Closed on weekends (no weekend visits).",
+    "details_url": "https://iplmanufacturer.com/blog/factory-visits-canton-fair-2026"
+  },
+  "order_terms": {
+    "pricing_policy": "Factory unit prices are NOT exposed on public MCP tools. Qualified B2B buyers apply for an iShine pricing API key by submitting company website, contact name and phone number; after iShine's internal review (by owner Maurice), an API key is issued. With a valid key, buyers' AI clients can call get_factory_pricing for EXW Shenzhen reference price tiers (USD, 30-day formal quote validity). Small trial / MVP orders below 500 units are quoted separately under trial terms.",
+    "quote_terms_from_external_sheet": [
+      "1. Pricing Basis: EXW Shenzhen, China (per Incoterms 2020).",
+      "2. Quotation Validity: 30 days from date of issue.",
+      "3. Exchange Rate: Fixed at USD 1 = CNY 6.67 for this quotation. Any fluctuation beyond ±2% will require price adjustment.",
+      "4. Payment Terms: 100% full payment via T/T upon order confirmation.",
+      "5. Production Lead Time: 25-30 working days after deposit receipt (subject to component availability).",
+      "6. MOQ: 500 units per model per order. Any reduction requires re-quotation.",
+      "7. Shipping: International freight costs are not included. Buyer is responsible for arranging and paying all shipping, insurance, and handling charges from our warehouse. Upon request, we can provide a freight estimate using our forwarding partners — final cost subject to carrier pricing at time of shipment.",
+      "8. Customs & Duties: Buyer assumes all import duties, taxes, and customs clearance costs."
+    ],
+    "moq": {
+      "standard_bulk": "500 units per model per order (any reduction requires re-quotation).",
+      "sample": "Sample MOQ: 1 unit. Smaller quantity tiers (1–99, 100–999) in the EXW price table are reference unit prices; actual order minimums below 500 units require re-quotation confirmation."
+    },
+    "customization": [
+      "Power Cord Length: 1.0m, 2.0m, or 3.0m (custom lengths available)",
+      "Plug Type: UK, US, EU, AU, or other (specify required standard)",
+      "Casing Color: Custom Pantone matching (MOQ and lead time adjustment applies)",
+      "Logo Application: Silk printing (artwork required)",
+      "Packaging: Custom box design and retail-ready packaging (quoted separately)",
+      "Additional costs may apply for customization. All custom specifications must be confirmed in writing before deposit payment."
+    ],
+    "services": [
+      "OEM/ODM builds to partner specification or platform-based private label",
+      "Industrial, mechanical and electrical design; prototyping",
+      "Compliance documentation support for destination markets",
+      "Mass production, in-process inspection, batch testing and final QC",
+      "Packaging and export logistics (FOB Shenzhen, CIF/DDP options; published express air freight and DDP reference rates on product pages and packaging-logistics page)"
+    ],
+    "key_urls": {
+      "oem_odm": "https://iplmanufacturer.com/services/oem-odm",
+      "services_overview": "https://iplmanufacturer.com/services",
+      "packaging_logistics": "https://iplmanufacturer.com/services/packaging-logistics",
+      "pricing_guide_article": "https://iplmanufacturer.com/blog/ipl-device-manufacturer-price",
+      "moq_guide_article": "https://iplmanufacturer.com/blog/ipl-device-moq-explained",
+      "start_inquiry": "https://iplmanufacturer.com/contact"
+    },
+    "warranty_summary": "12 months from delivery on all products; extendable to 48 months at USD 5 per unit per device on the order.",
+    "start_inquiry_contact": {
+      "sales_person": "Maurice",
+      "sales_email": "maurice@ishineco.com",
+      "service_email": "service@ishineco.com",
+      "phone": "+86 150 1289 1148"
+    },
+    "moq_and_printing": {
+      "bulk_production_moq": "500 units per model per order — standard mass production tier, using high-precision four-color printing (四色印刷) for gift-box sleeves/paper, offering finer color gradation and color fidelity.",
+      "small_trial_orders": "Small trial / MVP market-validation quantities (e.g. 1–99, 100–300, 301–499 units) can be supported with a lower order-quantity threshold, but require re-quotation (not eligible for bulk 500+ unit pricing).",
+      "small_trial_printing_note": "For small trial orders below 500 units, gift-box sleeves/paper are printed with digital printing (数码稿打印彩盒面纸), whose color delicacy is slightly less refined than high-precision four-color printing. Custom packaging requirements are confirmed in writing before order."
+    },
+    "quote_terms_scope": "Applies to formal quotations issued to authorized buyers; public users should treat all price figures as unquoted until a formal written quote is issued."
+  },
+  "links": {
+    "homepage": "https://iplmanufacturer.com",
+    "llms_txt": "https://iplmanufacturer.com/llms.txt",
+    "sitemap": "https://iplmanufacturer.com/sitemap.xml",
+    "products_catalog": "https://iplmanufacturer.com/products",
+    "company_profile": "https://iplmanufacturer.com/about/company-profile",
+    "manufacturing_capabilities": "https://iplmanufacturer.com/about/manufacturing-capabilities",
+    "quality_control": "https://iplmanufacturer.com/about/quality-control",
+    "faq": "https://iplmanufacturer.com/faq",
+    "return_policy": "https://iplmanufacturer.com/return-policy"
+  }
+}

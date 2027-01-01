@@ -1,0 +1,10 @@
+node_modules/
+.netlify/
+dist/
+_website-repo/
+tmp-site-test/
+.env
+.env.*
+!.env.example
+
+.private-config/

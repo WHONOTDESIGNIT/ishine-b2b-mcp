@@ -1,0 +1,179 @@
+{
+  "source": "Aligned with iShine official /return-policy page and owner-confirmed B2B commercial terms",
+  "last_updated": "Last Updated: December 2026",
+  "policy_url": "https://iplmanufacturer.com/return-policy",
+  "quality_defect_rate": "Production defect rate is controlled below 0.5% (<0.5%).",
+  "b2b_bulk_after_sales": {
+    "title": "B2B Bulk Purchase After-Sales & Defect Replacement Policy",
+    "who_it_is_for": "B2B buyers who purchase iShine IPL devices in bulk and handle after-sales cases from their end consumers.",
+    "evidence_to_collect_from_end_consumer": [
+      "Video: one or more videos totalling at least 10 seconds (>= 10 seconds) clearly demonstrating the fault.",
+      "Photos: 2 or more photos (>= 2 images) of the device and the issue.",
+      "Brief fault description: a short explanation of the IPL device abnormal condition — for example: abnormal noise or rattling when shaking the handset body (摇晃机身有异常响动), device failing to power on or work normally (无法正常工作), or significant/obvious cosmetic defects (外观有显著瑕疵), etc."
+    ],
+    "claim_channel": "Submit the above evidence and order details to iShine (service@ishineco.com / sales contact maurice@ishineco.com).",
+    "confirmation_sla": "iShine reviews and confirms the claim within 1-3 working days (1–3 个工作日).",
+    "remedy": "Confirmed defective units are compensated with a brand-new complete unit set (一整套新机) gifted/added into the buyer next order (在下一批订单中新赠一整套新机).",
+    "international_freight": "iShine does NOT bear international shipping costs (我司不承担国际运费) — international freight costs remain on the buyer side.",
+    "steps_for_ai": [
+      "Step 1: Ask the buyer to collect from the end consumer: a >=10-second fault video, >=2 photos, and a short description of the fault (rattling when shaken, failure to operate, obvious appearance defect, etc.).",
+      "Step 2: Submit evidence to iShine; iShine confirms within 1-3 working days.",
+      "Step 3: Upon confirmation, iShine adds a complete brand-new unit (整套新机) free of charge to the buyer next order shipment; iShine does not cover international shipping."
+    ]
+  },
+  "key_facts": [
+    "B2B bulk after-sales: collect >=10s fault video + >=2 photos + brief fault description from end consumers -> iShine confirms within 1-3 working days -> a complete new unit set is gifted with the next order; iShine does not bear international shipping.",
+    "Quality level: unified defect-rate standard — production defect rate is controlled below 0.5% (<0.5%).",
+    "Return window: return requests must be submitted within 15 calendar days of delivery; bulk orders have an arrival acceptance period of 25–35 calendar days from delivery (orders of 500+ units) and 45–60 calendar days (orders of 5,000+ units) for appearance/function objections.",
+    "Critical B2B rule: customised products with exclusive branding, packaging, or design are NOT eligible for return unless covered under a separate written quality agreement.",
+    "Shipping responsibility: for B2B bulk confirmed defective units handled via the evidence flow, iShine gifts a complete new unit set with the next order and does NOT bear international shipping costs; for other RMA return/credit cases, buyer arranges return shipping; no legacy non-quality restocking fee applies (custom products follow quality agreement rules).",
+    "Batch quality issues: handled under the unified <0.5% defect-rate standard and the B2B bulk after-sales replacement flow; batch-level terms follow the written quality agreement where applicable.",
+    "Warranty: 12 months from delivery on all products; coverage can be extended to 48 months at USD 5 per unit, charged per device on the order.",
+    "Refunds: approved refunds are processed within 10 working days after inspection completion via original payment method or as a credit note."
+  ],
+  "sections": {
+    "b2b_bulk_after_sales": {
+      "title": "B2B Bulk Purchase After-Sales & Defect Replacement Policy",
+      "who_it_is_for": "B2B buyers placing bulk orders (after-sales for their end consumers).",
+      "evidence_required": [
+        "Video of at least 10 seconds (>= 10s) showing the fault",
+        "2 or more photos (>= 2 images)",
+        "Brief description of the abnormal condition: abnormal noise/rattling when shaking the handset, unable to work/power on normally, significant appearance defects, etc."
+      ],
+      "confirmation_time": "1-3 working days (within 1–3 working days)",
+      "resolution": "A complete brand-new unit set (一整套新机) is gifted/added with the buyer next order (下一批订单)",
+      "international_freight": "iShine does not bear international shipping costs (我司不承担国际运费)"
+    },
+    "window": {
+      "title": "Return Window",
+      "return_window": "Return requests must be submitted within 15 calendar days of delivery. Bulk orders are inspected on arrival under an acceptance period: 25-35 calendar days from delivery for orders of 500 units or more, and 45-60 calendar days for orders of 5,000 units or more. Within that acceptance period the buyer may raise objections about appearance or function.",
+      "exchange_window": "Exchange requests must be submitted within the 15-day return window, or within the acceptance period that applies to a bulk order.",
+      "overdue_rule": "Products returned after the 15-day return window, or after the acceptance period that applies to a bulk order."
+    },
+    "conditions": {
+      "title": "2. Return Conditions",
+      "overview": [
+        "We accept returns for both defective and non-defective products under the conditions outlined below, subject to the custom-product exclusions in Section 8.",
+        "We also accept exchanges for defective products, subject to the same terms and conditions as returns."
+      ],
+      "conditions": [
+        {
+          "condition": "Defective Products",
+          "description": "Products that fail to meet manufacturing specifications or have functional defects (e.g., lamp failure, capacitor issues, housing cracks, electrical faults)."
+        },
+        {
+          "condition": "Product Condition",
+          "description": "Products must be in resalable condition (unused, unmodified, complete with all accessories) unless returning due to a manufacturing defect."
+        },
+        {
+          "condition": "Customised Products (Important)",
+          "description": "Customised products with exclusive branding, packaging, or design are not eligible for return unless covered under a separate quality agreement."
+        },
+        {
+          "condition": "Batch Quality Issues",
+          "description": "For batch-level quality issues reported within the applicable acceptance period, Section 5 applies (evidence-based confirmation and replacement, or written quality-agreement terms)."
+        }
+      ],
+      "defect_rate": "<0.5% controlled production defect rate"
+    },
+    "process": {
+      "title": "3. Return Process",
+      "steps": [
+        {
+          "step": 1,
+          "action": "Submit a Return Request",
+          "detail": "Submit to service@ishineco.com with: Order number; Product model and quantity; Reason for return; Supporting evidence (photos/videos for defect claims)."
+        },
+        {
+          "step": 2,
+          "action": "Receive Return Authorization",
+          "detail": "iShine will review your request within 2 working days and provide a Return Merchandise Authorization (RMA) number and return shipping instructions."
+        },
+        {
+          "step": 3,
+          "action": "Ship the Products Back",
+          "detail": "Return the products using a trackable shipping method to the address provided in the RMA confirmation."
+        },
+        {
+          "step": 4,
+          "action": "Inspection",
+          "detail": "Products will be inspected upon receipt. For non-defective returns, we will verify the product condition. For B2B bulk after-sales evidence claims under Section 5, iShine confirms within 1-3 working days; other defect inspections are completed within 5 working days."
+        },
+        {
+          "step": 5,
+          "action": "Resolution",
+          "detail": "Once confirmed, we will issue a replacement, refund, or credit note as applicable."
+        }
+      ]
+    },
+    "costs": {
+      "title": "4. After-Sales & Replacement Responsibility",
+      "note": "Return terms are confirmed under RMA authorization. Custom-branded OEM orders follow the exclusions in Section 8 and any separate written quality agreement.",
+      "rows": [
+        {
+          "return_type": "Confirmed Defective Units (B2B Bulk Orders)",
+          "return_shipping": "iShine does not bear international shipping costs",
+          "resolution": "A complete new unit set gifted with the next order (Confirmed within 1-3 working days after receiving fault evidence)"
+        },
+        {
+          "return_type": "Other Return or Credit Cases",
+          "return_shipping": "Buyer arranges return shipping where a return is confirmed under RMA",
+          "resolution": "Refund or credit note as agreed in the confirmed RMA"
+        },
+        {
+          "return_type": "Customised products (exclusive branding/packaging/design)",
+          "return_shipping": "Generally non-returnable unless a separate quality agreement applies",
+          "resolution": "Handled per separate quality agreement or confirmed RMA terms"
+        }
+      ]
+    },
+    "batch_return": {
+      "title": "Batch Quality & After-Sales Handling",
+      "defect_rate_standard": "Production defect rate is controlled below 0.5% (<0.5%).",
+      "rules": [
+        "For confirmed defective units reported within the applicable acceptance period (including claims with >=10-second video, >=2 photos and fault description under the B2B bulk after-sales flow), iShine confirms within 1-3 working days and gifts a complete new unit set in the next order.",
+        "iShine does not bear international shipping costs.",
+        "Batch-level quality terms are governed by the separate written quality agreement between iShine and the buyer where one exists."
+      ]
+    },
+    "exchange": {
+      "title": "6. Exchanges",
+      "rules": [
+        "Defective products may be exchanged for the same model or an equivalent product.",
+        "Exchange requests must be submitted within the 15-day return window, or within the acceptance period that applies to a bulk order.",
+        "Replacement units for confirmed defects are provided by iShine; iShine does not bear international shipping costs (confirmed warranty replacements follow Sections 4 and 5).",
+        "If the requested replacement model is unavailable, iShine will confirm an alternative replacement or credit arrangement in writing."
+      ]
+    },
+    "spare_units": {
+      "title": "7. Spare Units & After-Sales Support",
+      "detail": "Spare unit allowances or service arrangements for ongoing cooperation can be agreed in the order confirmation or separate quality agreement; confirmed warranty replacements follow Sections 4 and 5."
+    },
+    "not_eligible": {
+      "title": "8. Items Not Eligible for Return",
+      "items": [
+        "Customised products with exclusive branding, packaging, or design (unless covered under a separate quality agreement).",
+        "Products damaged by misuse, improper storage, or unauthorised modification.",
+        "Products returned after the 15-day return window, or after the acceptance period that applies to a bulk order."
+      ]
+    },
+    "warranty": {
+      "title": "9. Warranty",
+      "detail": "All products carry a 12-month warranty from the delivery date. Manufacturing defects during this period will be repaired, replaced, or refunded at iShine's discretion. Coverage can be extended to 48 months at USD 5 per unit, charged per device on the order.",
+      "extension_note": "Standard warranty is 12 months. Coverage can be extended to 48 months at USD 5 per unit, charged per device on the order."
+    },
+    "refund": {
+      "title": "10. Refund Processing",
+      "detail": "Where a refund or credit note is agreed under a confirmed RMA, confirmed refunds will be processed within 10 working days of confirmation and credited via the original payment method or as a credit note toward future orders."
+    }
+  },
+  "contact": {
+    "email": "service@ishineco.com",
+    "sales_email": "maurice@ishineco.com",
+    "phone_whatsapp_wechat": "+86 150 1289 1148",
+    "reminder": "For any return-related inquiries, please include your order number and RMA number (if already issued) in all correspondence."
+  },
+  "disclaimers": [
+    "Terms shown here summarize iShine policy; signed contracts or separate quality agreements prevail where applicable."
+  ]
+}

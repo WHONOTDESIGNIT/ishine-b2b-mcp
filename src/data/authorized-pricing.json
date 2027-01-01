@@ -1,0 +1,389 @@
+{
+  "sheet_date": "2026-12-23",
+  "currency": "USD",
+  "incoterm": "EXW Shenzhen, China (Incoterms 2020)",
+  "moq_and_printing": "Standard bulk MOQ 500 units/model uses high-precision four-color printing for gift-box sleeves. Small trial/MVP orders below 500 units are quoted separately and use digital printing on box sleeves (slightly less fine color gradation).",
+  "terms_and_conditions": [
+    "1. Pricing Basis: EXW Shenzhen, China (per Incoterms 2020).",
+    "2. Quotation Validity: 30 days from date of issue.",
+    "3. Exchange Rate: Fixed at USD 1 = CNY 6.67 for this quotation. Any fluctuation beyond ±2% will require price adjustment.",
+    "4. Payment Terms: 100% full payment via T/T upon order confirmation.",
+    "5. Production Lead Time: 25-30 working days after deposit receipt (subject to component availability).",
+    "6. MOQ: 500 units per model per order. Any reduction requires re-quotation.",
+    "7. Shipping: International freight costs are not included. Buyer is responsible for arranging and paying all shipping, insurance, and handling charges from our warehouse. Upon request, we can provide a freight estimate using our forwarding partners — final cost subject to carrier pricing at time of shipment.",
+    "8. Customs & Duties: Buyer assumes all import duties, taxes, and customs clearance costs."
+  ],
+  "products": [
+    {
+      "slug": "lumi",
+      "name": "Lumi IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 26.5–27.8",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 29.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 27.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 26.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 24.2
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "lumi-2",
+      "name": "Lumi 2 IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 47.6–49.9",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 58
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 49.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 47.6
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 42.6
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "venus",
+      "name": "Venus IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 37.99–39.99",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 46
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 39.99
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 37.99
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 35.99
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "hestia",
+      "name": "Hestia IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 27.8–28.9",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 28.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 27.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 25.8
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "alpha",
+      "name": "Alpha IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 25.5–26.8",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 28.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 26.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 25.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 23.2
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "emerald",
+      "name": "Emerald IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 27.5–28.8",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 28.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 27.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 25.2
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "euno",
+      "name": "Euno IPL",
+      "external_quote_model_label": null,
+      "price_version": "cost-down version (labelled Closeout price on external sheet)",
+      "bulk_reference_500_2000_exw_usd": "USD 22.29–24.59",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 25.69
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 24.59
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 22.29
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 20.69
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": "Euno's price tiers are for its cost-down version (labelled 'Closeout price'). Always confirm with iShine before quoting: (1) performance differences between the cost-down version and the standard version, (2) current inventory availability, and (3) whether the closeout price is still valid."
+    },
+    {
+      "slug": "themis",
+      "name": "Themis IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 29.8–30.9",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 32.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 29.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 28.5
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "hebe",
+      "name": "Hebe IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 29.8–30.9",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 32.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 29.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 28.5
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "helix",
+      "name": "Helix IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 28.59–32",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 36.5
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 32
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 28.59
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 26.59
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "eirene",
+      "name": "Eirene IPL",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": null,
+      "exw_price_tiers_usd": null,
+      "pricing_basis": "Factory price quoted on request for this model (not listed in the 2026-12-23 sheet)",
+      "special_price_warning": null
+    },
+    {
+      "slug": "wooden",
+      "name": "Wooden",
+      "external_quote_model_label": null,
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": null,
+      "exw_price_tiers_usd": null,
+      "pricing_basis": "Factory price quoted on request for this model (not listed in the 2026-12-23 sheet)",
+      "special_price_warning": null
+    },
+    {
+      "slug": "led-therapy-mask-001a",
+      "name": "LED Therapy Mask 001A",
+      "external_quote_model_label": "SLD01",
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 59.5–62.5",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 65.5
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 62.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 59.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 54.5
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "led-therapy-mask-002a",
+      "name": "LED Therapy Mask 002A",
+      "external_quote_model_label": "SLD02",
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 48.5–52.5",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 55.2
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 52.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 48.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 43.5
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    },
+    {
+      "slug": "led-therapy-panel-f618",
+      "name": "LED Therapy Panel F618",
+      "external_quote_model_label": "3018",
+      "price_version": "standard external price sheet",
+      "bulk_reference_500_2000_exw_usd": "USD 55.9–62.5",
+      "exw_price_tiers_usd": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 67.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 62.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 55.9
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 52.9
+        }
+      ],
+      "pricing_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+      "special_price_warning": null
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "source_file": "产品报价表-iShine-外部版-20261223.xls (sheet: Product catalog)",
+  "sheet_date": "2026-12-23",
+  "currency": "USD",
+  "price_basis": "EXW Shenzhen, China (Incoterms 2020); per-unit reference prices by quantity tier",
+  "sales_contact": {
+    "name": "Maurice",
+    "email": "maurice@ishineco.com",
+    "phone": "+86-15012891148"
+  },
+  "terms_and_conditions": [
+    "1. Pricing Basis: EXW Shenzhen, China (per Incoterms 2020).",
+    "2. Quotation Validity: 30 days from date of issue.",
+    "3. Exchange Rate: Fixed at USD 1 = CNY 6.67 for this quotation. Any fluctuation beyond ±2% will require price adjustment.",
+    "4. Payment Terms: 100% full payment via T/T upon order confirmation.",
+    "5. Production Lead Time: 25-30 working days after deposit receipt (subject to component availability).",
+    "6. MOQ: 500 units per model per order. Any reduction requires re-quotation.",
+    "7. Shipping: International freight costs are not included. Buyer is responsible for arranging and paying all shipping, insurance, and handling charges from our warehouse. Upon request, we can provide a freight estimate using our forwarding partners — final cost subject to carrier pricing at time of shipment.",
+    "8. Customs & Duties: Buyer assumes all import duties, taxes, and customs clearance costs."
+  ],
+  "customization_options_from_quote": [
+    "Power Cord Length: 1.0m, 2.0m, or 3.0m (custom lengths available)",
+    "Plug Type: UK, US, EU, AU, or other (specify required standard)",
+    "Casing Color: Custom Pantone matching (MOQ and lead time adjustment applies)",
+    "Logo Application: Silk printing (artwork required)",
+    "Packaging: Custom box design and retail-ready packaging (quoted separately)"
+  ],
+  "mapped_prices": {
+    "venus": {
+      "source_label": "Venus",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 46.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 39.99
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 37.99
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 35.99
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "lumi-2": {
+      "source_label": "LUMI 2",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 58.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 49.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 47.6
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 42.6
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "helix": {
+      "source_label": "Helix",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 36.5
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 32.0
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 28.59
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 26.59
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "lumi": {
+      "source_label": "LUMI",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 29.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 27.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 26.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 24.2
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "themis": {
+      "source_label": "Themis-SKN002",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 32.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 29.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 28.5
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "hestia": {
+      "source_label": "Hestia",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 28.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 27.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 25.8
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "hebe": {
+      "source_label": "Hebe",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 32.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 29.8
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 28.5
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "euno": {
+      "source_label": "Closeout price\n\nEuno",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 25.69
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 24.59
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 22.29
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 20.69
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "alpha": {
+      "source_label": "Alpha",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 28.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 26.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 25.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 23.2
+        }
+      ],
+      "notes_from_sheet": []
+    },
+    "emerald": {
+      "source_label": "Emerald",
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 30.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 28.8
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 27.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 25.2
+        }
+      ],
+      "notes_from_sheet": []
+    }
+  },
+  "unmapped_price_rows": [
+    {
+      "excel_label": "BI06",
+      "product_name": "Beauty device",
+      "features": [
+        "Mini pocket",
+        "Battery built-in"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 40.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 36.6
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 30.0
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 28.5
+        }
+      ]
+    },
+    {
+      "excel_label": "YK909",
+      "product_name": "Hair dryer",
+      "features": [
+        "High speed"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 52.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 49.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 48.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 47.5
+        }
+      ]
+    },
+    {
+      "excel_label": "MS1201",
+      "product_name": "Hair Curler",
+      "features": [
+        "New MCH Heater",
+        "Fast Heating",
+        "Memory function"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 42.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 41.0
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 40.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 39.5
+        }
+      ]
+    },
+    {
+      "excel_label": "IM-05",
+      "product_name": "Mini Portable Ice Maker",
+      "features": [
+        "Mini pocket",
+        "Ourdoor and indoor use",
+        "Battery built-in"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 48.0
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 45.0
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 39.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 32.5
+        }
+      ]
+    },
+    {
+      "excel_label": "SLD01",
+      "product_name": "Light Therapy Face Mask",
+      "features": [
+        "LED Beauty",
+        "4 Wavelength",
+        "600 LED Beads"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 65.5
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 62.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 59.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 54.5
+        }
+      ]
+    },
+    {
+      "excel_label": "SLD02",
+      "product_name": "Light Therapy Face Mask",
+      "features": [
+        "LED Beauty",
+        "Silicone features",
+        "7 colors LED",
+        "Battery built-in"
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 55.2
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 52.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 48.5
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 43.5
+        }
+      ]
+    },
+    {
+      "excel_label": "3018",
+      "product_name": "Mini LED Therapy Panel",
+      "features": [
+        "LED Panel Beauty",
+        "Blue, yellow, red, and infrared — four LED colours.",
+        "8 selectable colour‑combination modes."
+      ],
+      "tiers": [
+        {
+          "quantity_range": "1-99",
+          "unit_price_usd": 67.9
+        },
+        {
+          "quantity_range": "100-999",
+          "unit_price_usd": 62.5
+        },
+        {
+          "quantity_range": "1000-4999",
+          "unit_price_usd": 55.9
+        },
+        {
+          "quantity_range": ">=5000",
+          "unit_price_usd": 52.9
+        }
+      ]
+    }
+  ]
+}
