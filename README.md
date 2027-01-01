@@ -1,5 +1,7 @@
 # iShine B2B MCP
 
+[![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
+
 Official B2B MCP server for **iShine (Shenzhen iShine Technology Co., Ltd.)** — an OEM/ODM manufacturer of home-use IPL hair-removal devices and LED light-therapy beauty devices.
 
 This repository is the source of the public MCP endpoint used by buyers, purchasing agents and AI agents to look up iShine factory data: product specifications, MOQ and order terms, return policy, certifications, pricing access workflow and custom-project qualification.
