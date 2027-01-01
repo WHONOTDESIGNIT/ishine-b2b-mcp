@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.iplmanufacturer/ishine-ipl-manufacturer-mcp",
   "title": "iShine B2B IPL & Beauty Device Manufacturing MCP",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "B2B specs, MOQ, policies, compliance scope and pricing-key applications for iShine.",
-  "websiteUrl": "https://iplmanufacturer.com",
+  "websiteUrl": "https://mcp.iplmanufacturer.com/",
   "repository": {
     "url": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
     "source": "github"
@@ -18,7 +18,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://ishine-mcp.netlify.app/mcp"
+      "url": "https://mcp.iplmanufacturer.com/mcp"
     }
   ]
 }
