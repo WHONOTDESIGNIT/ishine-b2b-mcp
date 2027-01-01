@@ -2,6 +2,7 @@
 
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 [![iShine B2B MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp)
+[![iShine B2B MCP server](https://glama.ai/mcp/servers/WHONOTDESIGNIT/ishine-b2b-mcp/badges/score.svg)](https://glama.ai/mcp/servers/WHONOTDESIGNIT/ishine-b2b-mcp)
 
 Official B2B MCP server for **iShine (Shenzhen iShine Technology Co., Ltd.)** — an OEM/ODM manufacturer of home-use IPL hair-removal devices and LED light-therapy beauty devices.
 
@@ -19,7 +20,7 @@ Most B2B directories are built for humans scrolling a grid of product cards. An 
 
 [![iShine B2B MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp)
 
-This server is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp). On that page you can browse the tool definitions, check the quality score, and try the endpoint online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+This server is listed as a [Glama MCP connector](https://glama.ai/mcp/connectors/com.iplmanufacturer/ishine-ipl-manufacturer-mcp) and as a [Glama MCP server](https://glama.ai/mcp/servers/WHONOTDESIGNIT/ishine-b2b-mcp) entry for this repository. On that page you can browse the tool definitions, check the quality score, and try the endpoint online with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Install in MCP clients
 
