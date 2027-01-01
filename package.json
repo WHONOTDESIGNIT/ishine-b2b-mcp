@@ -1,6 +1,6 @@
 {
   "name": "ishine-b2b-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Read-only public B2B discovery MCP server for iShine (iplmanufacturer.com): product specs, MOQ and order terms, certification scope, factory profile and a buyer inquiry workflow.",
   "license": "MIT",
   "author": "iShine (Shenzhen iShine Technology Co., Ltd.)",
