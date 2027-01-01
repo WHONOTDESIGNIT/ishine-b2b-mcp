@@ -52,7 +52,30 @@ The production endpoint is a remote Streamable HTTP server, so no local build is
 }
 ```
 
-The public read-only tools need no credentials. The pricing tools (`get_factory_pricing`, `get_custom_project_guide`, `submit_custom_project_brief`, `submit_mockup_revision`) require an iShine-issued key, passed as `Authorization: Bearer <key>` or `x-api-key` — never inside tool arguments.
+Tools come in three tiers. The **10 keyless read-only tools** (catalogue, MOQ, order terms, return policy, certifications, company profile, pricing-access guide, application status, custom-project guide) need no credentials. The **2 keyless submission tools** (`submit_pricing_application`, `submit_agent_feedback`) transmit buyer details - website, contact name, mobile, email - to iShine, so a buyer has to agree before they run. The **2 key-issued tools** (`submit_custom_project_brief`, `submit_mockup_revision`, and factory EXW quotes through `get_factory_pricing`) need an iShine-issued key, passed as `Authorization: Bearer <key>` or `x-api-key` - never inside tool arguments. Published prices are suggested retail; factory EXW quotes need the key.
+
+## Install in Antigravity
+
+Antigravity 2.0 installs this repository as a plugin bundle (`plugin.json`, `skills/`, `mcp_config.json`):
+
+```bash
+agy plugin install https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+```
+
+The bundle ships the `ishine-b2b-sourcing` skill and registers the MCP server in `mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "ishine-b2b": {
+      "type": "http",
+      "url": "https://mcp.iplmanufacturer.com/mcp"
+    }
+  }
+}
+```
+
+The endpoint is remote, so no local build or runtime install is needed.
 
 ## Tools
 

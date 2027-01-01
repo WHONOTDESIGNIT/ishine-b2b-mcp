@@ -1,0 +1,18 @@
+{
+  "name": "ishine-b2b-mcp",
+  "displayName": "iShine B2B Catalog",
+  "version": "0.3.0",
+  "description": "Antigravity plugin bundle for the iShine B2B MCP server (home-use IPL hair-removal and LED light-therapy devices): 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit consent, and 2 tools that need a vendor-issued key.",
+  "logo": "assets/ishine-logo-400x400.png",
+  "author": {
+    "name": "WHONOTDESIGNIT",
+    "url": "https://github.com/WHONOTDESIGNIT"
+  },
+  "homepage": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+  "repository": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
+  "suggestedPrompts": [
+    "List iShine IPL and LED models with MOQ and suggested retail price",
+    "Which iShine models are covered by FDA 510(k) K222537?",
+    "How does the iShine factory pricing key application work?"
+  ]
+}

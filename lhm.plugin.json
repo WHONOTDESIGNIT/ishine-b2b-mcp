@@ -1,8 +1,8 @@
 {
   "author": "iShine",
   "authorUrl": "https://iplmanufacturer.com",
-  "cloudEndpoint": "https://ishine-mcp.netlify.app/mcp",
-  "description": "Read-only MCP server for iShine's public B2B catalogue (IPL hair-removal and LED light-therapy masks): product specs, MOQ and order terms, certification scope, factory profile and a buyer inquiry workflow. Public tools never return factory prices.",
+  "cloudEndpoint": "https://mcp.iplmanufacturer.com/mcp",
+  "description": "B2B MCP server for iShine (Shenzhen iShine Technology Co., Ltd.), home-use IPL hair-removal and LED light-therapy devices: 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to iShine with explicit buyer consent, and 2 tools that need an iShine-issued key. Published prices are suggested retail.",
   "homepage": "https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp",
   "identifier": "whonotdesignit-ishine-b2b-mcp",
   "name": "iShine B2B Catalog MCP",
@@ -536,7 +536,7 @@
       }
     }
   ],
-  "version": "0.2.0",
+  "version": "0.3.0",
   "category": "developer",
   "icon": "https://raw.githubusercontent.com/WHONOTDESIGNIT/ishine-b2b-mcp/main/assets/ishine-logo-400x400.png",
   "tags": [
