@@ -12,6 +12,38 @@ This repository is the source of the public MCP endpoint used by buyers, purchas
 
 Most B2B directories are built for humans scrolling a grid of product cards. An AI agent that needs to answer "can this factory do 300 units of an IPL device, what certifications do they hold, and how do I get a quote?" has no way to ask. This MCP server exposes the same facts as structured tool calls, with a built-in rule that public tools never invent factory prices.
 
+## Install in MCP clients
+
+The production endpoint is a remote Streamable HTTP server, so no local build is needed — point any MCP client at the URL.
+
+**Claude Desktop** (`claude_desktop_config.json`) and **Cursor** (`~/.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "ishine-b2b": {
+      "type": "http",
+      "url": "https://ishine-mcp.netlify.app/mcp"
+    }
+  }
+}
+```
+
+**VS Code** (`.vscode/mcp.json`):
+
+```json
+{
+  "servers": {
+    "ishine-b2b": {
+      "type": "http",
+      "url": "https://ishine-mcp.netlify.app/mcp"
+    }
+  }
+}
+```
+
+The public read-only tools need no credentials. The pricing tools (`get_factory_pricing`, `get_custom_project_guide`, `submit_custom_project_brief`, `submit_mockup_revision`) require an iShine-issued key, passed as `Authorization: Bearer <key>` or `x-api-key` — never inside tool arguments.
+
 ## Tools
 
 | Tool | What it does |
@@ -59,6 +91,10 @@ This server is published in the official MCP Registry as `com.iplmanufacturer/is
 
 - Entry: https://registry.modelcontextprotocol.io/v0/servers/com.iplmanufacturer%2Fishine-ipl-manufacturer-mcp/versions/latest
 - `server.json`: [`server.json`](./server.json)
+
+## Assets
+
+- `assets/ishine-logo-400x400.png` — 400×400 PNG wordmark, used as the server icon in marketplace listings.
 
 ## License
 
