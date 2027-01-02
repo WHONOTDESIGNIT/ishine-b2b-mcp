@@ -136,3 +136,7 @@ MIT — see [LICENSE](./LICENSE).
 ## Accuracy note
 
 Every figure this server returns traces to the company own published declarations at https://iplmanufacturer.com/supplier.json and https://iplmanufacturer.com/llms.txt. Fields without a public source are left empty rather than estimated.
+
+## Data sent by this plugin
+
+The ten read-only tools return public catalogue data and send nothing about the user. Two tools are different: `submit_pricing_application` sends the buyer's company website, contact name, mobile phone and business email to iShine for human review, and `submit_agent_feedback` sends the feedback text the buyer writes. Both are only meant to be called after the buyer agrees. Two further tools, `submit_custom_project_brief` and `submit_mockup_revision`, need a key issued by iShine and send the project details the buyer enters. The plugin itself stores nothing; every request goes to `mcp.iplmanufacturer.com`.
