@@ -1,0 +1,11 @@
+{
+  "name": "ishine-b2b-mcp",
+  "version": "0.3.0",
+  "description": "B2B sourcing MCP server for iShine (Shenzhen iShine Technology Co., Ltd.), home-use IPL hair-removal and LED light-therapy devices: 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit buyer consent, and 2 tools that need a vendor-issued key. Published prices are suggested retail.",
+  "mcpServers": {
+    "ishine-b2b": {
+      "type": "http",
+      "url": "https://mcp.iplmanufacturer.com/mcp"
+    }
+  }
+}
